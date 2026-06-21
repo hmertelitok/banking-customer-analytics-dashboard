@@ -184,3 +184,8 @@ Additional technical documentation is included in the `docs` folder:
 This project was created to demonstrate practical Power BI skills in customer analytics, risk reporting, DAX calculations, dashboard design, data preparation, data localization and BI storytelling.
 
 It reflects an end-to-end business intelligence workflow from raw data preparation to dashboard development and insight generation.
+
+## Dataset Source
+
+The dataset used in this project is based on the **American Bank Dataset**. The dataset was transformed, localized into Turkish and prepared for Power BI reporting as part of this portfolio project.
+
